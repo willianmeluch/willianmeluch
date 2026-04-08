@@ -1,16 +1,23 @@
-## Hi there 👋
+Olá, me chamo Willian
 
-<!--
-**willianmeluch/willianmeluch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou estudante de Análise e Desenvolvimento de Sistemas (PUC-PR), com foco em aprender desenvolvimento de software e evoluir na área de tecnologia.
 
-Here are some ideas to get you started:
+Atualmente estou estudando e desenvolvendo projetos com:
+- Java (POO)
+- Python
+- SQL
+- HTML, CSS e JavaScript
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Projetos
+
+- Simulador de financiamento em Java
+- Sistema acadêmico em Python (CRUD)
+- Website institucional (HTML/CSS/JS)
+
+Em evolução
+
+Buscando evoluir em lógica de programação, backend e boas práticas de desenvolvimento.
+
+Contato
+
+- Email: willianmeluch_@hotmail.com
